@@ -19,7 +19,9 @@ from telegram.ext import (
 TOKEN = os.environ["BOT_TOKEN"]
 BASE_URL = os.environ["RENDER_EXTERNAL_URL"]
 
-logging.basicConfig(level=logging.INFO)
+logging.basicConfig(level=logging.WARNING)
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
