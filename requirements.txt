@@ -1,2 +1,2 @@
 python-telegram-bot[webhooks]
-yt-dlp[default]
+yt-dlp[default,deno]
